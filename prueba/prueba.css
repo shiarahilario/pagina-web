@@ -1,0 +1,148 @@
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img { max-width: 100%; display: block; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #421717;                 
+  background: #fddddd;            
+  line-height: 1.6;
+}
+
+header {
+  background: #a3082c;           
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 16px;
+  border-bottom: 4px solid #d41445;
+}
+header h1 { margin: 0 0 6px; letter-spacing: 2px; font-size: 20px; }
+header h2 { margin: 0 0 8px; font-size: 40px; text-transform: uppercase; }
+header p  { margin: 0; opacity: 0.95; }
+
+
+nav {
+  background: #b60e34;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0 12px;
+  padding: 6px 4px;
+}
+nav a:hover { text-decoration: underline; }
+
+
+section {
+  padding: 28px 16px;
+  max-width: 1100px;
+  margin: 24px auto;
+  background: #ffffff;           
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+section h2 {
+  text-align: center;
+  margin: 0 0 14px;
+  color: #ff0026;                
+  border-bottom: 2px solid #a50019;
+  padding-bottom: 6px;
+}
+
+
+.yo-overlay {
+  max-width: 1100px;
+  margin: 24px auto 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.yo img {
+  width: 100%;
+  height: 550px;                  
+  object-fit: cover;
+  opacity: 0.95;
+}
+.hero-overlay {
+  position: relative;
+  margin-top: -70px;              
+  padding: 12px 16px;
+  color: #ffffff;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.85) 100%);
+}
+.yo-overlay h3 { margin: 0 0 4px; font-size: 18px; }
+.yo-overlay p  { margin: 0; opacity: 0.9; }
+
+#biografia p { margin: 0; color: #6b0000; }
+
+.albums-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.album-card {
+  width: 180px;                   
+  background: #241513;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.album-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.album-card .info {
+  padding: 10px 12px 14px;
+}
+.album-card h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: #ffd6d6;
+}
+.album-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #cbbfb6;
+}
+
+
+.social {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.redes a {
+  display: inline-block;
+  background: #ffffff;
+  color: #a3082c;
+  border: 2px solid #ffc7cf;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.redes a:hover {
+  background: #d41445;
+  color: #ffffff;
+}
+
+
+footer {
+  background: #a3082c;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+  border-top: 4px solid #b60e34;
+  border-radius: 12px 12px 0 0;
+}
